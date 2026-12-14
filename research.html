@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Research - Studio Rhys</title>
+<meta name="description" content="Research into how mission-driven teams in Amsterdam use the information they already have. Everyone who takes part gets the findings, free.">
+<link rel="canonical" href="https://studio-rhys.com/research">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#173F35">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Studio Rhys">
+<meta property="og:url" content="https://studio-rhys.com/research">
+<meta property="og:title" content="How do mission-driven teams use what they already know?">
+<meta property="og:description" content="Research into how mission-driven teams in Amsterdam use the information they already have. Everyone who takes part gets the findings, free.">
+<meta property="og:image" content="https://studio-rhys.com/og-image-v2.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/fonts/atkinson-hyperlegible-next-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/atkinson-hyperlegible-next-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+</head>
+<body>
+<style id="main-style">
+@font-face{font-family:"Atkinson Hyperlegible Next";src:url(/fonts/atkinson-hyperlegible-next-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Atkinson Hyperlegible Next";src:url(/fonts/atkinson-hyperlegible-next-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Atkinson Hyperlegible Next";src:url(/fonts/atkinson-hyperlegible-next-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Atkinson Hyperlegible Mono";src:url(/fonts/atkinson-hyperlegible-mono-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+
+/* VOICE everyday, warm and plain; Studio Rhys bold register for readers new to the work
+   IDEA a field researcher's one-page brief: what I'm asking, why, what you get
+   PICTURE a machine diagram: a loose pile of real sources, lines converging into a working processor, lines fanning out to three concrete results
+   COLOUR paper ground, forest brand and processor, mint panels, rust once for the ask
+   TYPE Atkinson Hyperlegible Next 600/400, Atkinson Hyperlegible Mono for numerals
+   LAYOUT laptop: title and lead, then the diagram full width; beliefs as a forest band of rows; stories as cards; phone: everything stacks, diagram top to bottom */
+:root{color-scheme:light dark;--paper:light-dark(#fdfcfa,#14120f);--ink:light-dark(#24211c,#f1ede6);--muted:light-dark(#5f594f,#b9b2a6);--rule:light-dark(#e9e5db,#36322b);--forest:light-dark(#173f35,#8fc3b2);--forestbg:#173f35;--rust:light-dark(#b54a2a,#e8896b);--mint:light-dark(#e8f0ed,#1d2d28);--chip:light-dark(#ffffff,#1d1a16);--tray:light-dark(#f6f4ef,#1a1815);--onf:rgba(253,252,250,.82);--onfm:rgba(253,252,250,.62)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 "Atkinson Hyperlegible Next",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1120px;margin:0 auto}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;font-weight:600;font-size:16px}
+.top a{color:var(--muted);font-weight:500;text-decoration:none}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.08;letter-spacing:-.02em;font-weight:600;color:var(--forest);margin:28px 0 16px;max-width:17em}
+.lead{font-size:clamp(18px,2vw,21px);color:var(--muted);max-width:36em;margin:0 0 28px}
+.btn{display:inline-block;background:var(--rust);color:#fff;font-weight:500;font-size:16px;padding:12px 20px;border-radius:6px;text-decoration:none}
+.btnrow{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.btnrow .addr{color:var(--muted);font-size:15px}
+.flow{display:grid;grid-template-columns:minmax(0,1.5fr) 64px minmax(0,.95fr) 64px minmax(0,.9fr);align-items:stretch;margin-top:48px;padding:28px;border-radius:6px;background:var(--tray)}
+.stage{display:flex;flex-direction:column;justify-content:center}
+.lab{font-size:14.5px;font-weight:500;color:var(--muted);margin:0 0 14px}
+.pile{display:flex;flex-wrap:wrap;gap:10px 8px;align-content:center}
+.pile .src{display:inline-flex;align-items:center;gap:6px;background:var(--chip);border:1px solid var(--rule);border-radius:6px;padding:6px 10px 6px 8px;font-size:14px;box-shadow:0 1px 0 var(--rule)}
+.pile .src svg{flex:none;color:var(--muted)}
+.pile .src:nth-child(4n+1){transform:rotate(-2.2deg)}
+.pile .src:nth-child(4n+2){transform:rotate(1.6deg) translateY(3px)}
+.pile .src:nth-child(4n+3){transform:rotate(-.8deg) translateY(-2px)}
+.pile .src:nth-child(4n){transform:rotate(2.4deg)}
+.wire{position:relative;color:var(--muted)}
+.wire svg{position:absolute;inset:0;width:100%;height:100%}
+.wire .down{display:none}
+.machine{position:relative;background:var(--forestbg);color:#fdfcfa;border-radius:6px;padding:22px 22px 20px;align-self:center;width:100%}
+.machine .name{display:block;font-weight:600;font-size:22px;line-height:1.2;margin-bottom:20px}
+.machine ol{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.machine li{display:grid;grid-template-columns:72px minmax(0,1fr);align-items:center;gap:12px;font-size:15px;font-weight:500;color:var(--onf)}
+.machine li i{display:block;height:6px;border-radius:3px;background:rgba(253,252,250,.14);overflow:hidden}
+.machine li i::after{content:"";display:block;height:100%;width:0;background:#8fc3b2;border-radius:3px;animation:f1 6s linear infinite}
+.machine li:nth-child(2) i::after{animation-name:f2}
+.machine li:nth-child(3) i::after{animation-name:f3}
+.machine li:nth-child(4) i::after{animation-name:f4}
+@keyframes f1{0%{width:0}18%{width:100%}92%{width:100%;opacity:1}100%{width:100%;opacity:0}}
+@keyframes f2{0%,20%{width:0}38%{width:100%}92%{width:100%;opacity:1}100%{width:100%;opacity:0}}
+@keyframes f3{0%,40%{width:0}58%{width:100%}92%{width:100%;opacity:1}100%{width:100%;opacity:0}}
+@keyframes f4{0%,60%{width:0}78%{width:100%}92%{width:100%;opacity:1}100%{width:100%;opacity:0}}
+@media(prefers-reduced-motion:reduce){.machine li i::after{animation:none;width:100%}}
+.outs{display:grid;grid-template-rows:repeat(3,auto);gap:12px}
+.out{display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;align-items:center;background:var(--chip);border:1px solid var(--rule);border-radius:6px;padding:14px 16px}
+.out .ic{width:40px;height:40px;border-radius:50%;background:var(--mint);color:var(--forest);display:grid;place-items:center}
+.out b{display:block;color:var(--forest);font-weight:600;font-size:18px;line-height:1.25}
+h2{font-size:clamp(26px,3vw,34px);line-height:1.15;letter-spacing:-.01em;font-weight:600;color:var(--forest);margin:0 0 24px;max-width:22em}
+.beliefs{background:var(--forestbg);color:var(--onf)}
+.beliefs h2{color:#fdfcfa;margin-bottom:12px}
+.brow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:6px 48px;padding:18px 0;border-top:1px solid rgba(253,252,250,.14);align-items:baseline}
+.brow:first-of-type{border-top:0}
+.brow h3{margin:0;font-size:19px;line-height:1.3;font-weight:500;color:#fdfcfa}
+.brow p{margin:0;font-size:16px;color:var(--onfm)}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.card{border:2px solid var(--rule);border-radius:6px;padding:24px}
+.card h3{font-size:20px;margin:0 0 8px;font-weight:600;color:var(--forest)}
+.card p{margin:0;color:var(--muted);font-size:16px}
+.after{color:var(--muted);margin:24px 0 0;max-width:40em}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+ol.steps{list-style:none;padding:0;margin:0;display:grid;gap:16px;counter-reset:s}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;align-items:start}
+ol.steps li::before{content:counter(s);width:32px;height:32px;border-radius:6px;background:var(--mint);color:var(--forest);font-weight:600;display:grid;place-items:center;font-size:15px}
+ol.steps b{display:block}
+ol.steps span{color:var(--muted);font-size:16px;display:block}
+.give{background:var(--mint);border-radius:6px;padding:28px}
+.fig{font-family:"Atkinson Hyperlegible Mono",ui-monospace,monospace;font-weight:500;font-size:clamp(48px,6vw,64px);line-height:1;color:var(--rust);letter-spacing:-.02em}
+.give h3{font-size:22px;margin:12px 0 8px;color:var(--forest)}
+.give p{margin:0 0 10px;color:var(--muted)}
+.give ul{margin:8px 0 0;padding-left:20px;color:var(--ink)}
+.honest{border-top:2px solid var(--rule)}
+.honest p{max-width:40em;color:var(--muted);margin:0 0 12px}
+.honest p:first-of-type{color:var(--ink)}
+.foot{background:var(--forestbg);color:var(--onf)}
+.foot h2{color:#fdfcfa}
+.foot a{color:#fdfcfa}
+.foot .mail{display:inline-block;font-size:clamp(20px,3vw,28px);font-weight:600;color:#fdfcfa;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}
+.foot p{max-width:36em;margin:0 0 16px}
+.foot small{display:block;margin-top:32px;color:var(--onfm);font-size:14.5px}
+.editbar{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));display:flex;gap:8px;align-items:center;z-index:10;background:var(--paper);border:1px solid var(--rule);border-radius:6px;padding:8px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.editbar button{font:500 15px "Atkinson Hyperlegible Next",system-ui,sans-serif;border-radius:6px;padding:9px 14px;cursor:pointer;border:1px solid var(--rule);background:var(--chip);color:var(--ink);min-height:40px}
+.editbar button.primary{background:var(--forestbg);border-color:var(--forestbg);color:#fdfcfa}
+.editbar button:disabled{opacity:.5;cursor:default}
+.editbar .msg{font-size:14px;color:var(--muted);padding:0 4px;max-width:16em}
+body.editing [data-k]{outline:1px dashed var(--muted);outline-offset:3px;border-radius:3px;cursor:text}
+body.editing [data-k]:focus{outline:2px solid var(--rust)}
+body.editing .foot [data-k],body.editing .beliefs [data-k],body.editing .machine [data-k]{outline-color:rgba(253,252,250,.6)}
+body.editing a{pointer-events:none}
+body.editing a [data-k],body.editing a[data-k]{pointer-events:auto}
+@media(max-width:900px){.flow{grid-template-columns:minmax(0,1fr);padding:20px}.wire{height:44px}.wire svg{display:none}.wire .down{display:block;position:absolute;left:50%;top:6px;bottom:6px;width:2px;background:currentColor;transform:translateX(-1px)}.wire .down::after{content:"";position:absolute;left:-5px;bottom:-2px;border:6px solid transparent;border-top:8px solid currentColor;border-bottom:0}.three{grid-template-columns:minmax(0,1fr)}.split{grid-template-columns:minmax(0,1fr);gap:32px}.brow{grid-template-columns:minmax(0,1fr);gap:8px}}
+</style>
+<div id="app"></div>
+<script type="application/json" id="copy">{
+ "title": "How do mission-driven teams use what they already know?",
+ "lead": "I'm talking to mission driven organisations in Amsterdam about the information behind their work. I want to understand where it helps, where you get stuck, and what could give you time back. Everyone who takes part gets the findings for free.",
+ "cta": "Get a coffee with me",
+ "email": "rhys@studio-rhys.com",
+ "flowHead": "What most teams already collect",
+ "chips": ["Email","Spreadsheets","Funder reports","Volunteer notes","WhatsApp groups","Booking and invoicing tools","Website analytics","Random docs","CRM","Shared drives","Calendars","Surveys","Social media","Paper forms"],
+ "hub": "One clear picture of your work",
+ "process": ["Wrangle","Plan","Analyse","Act"],
+ "outHead": "What you get back",
+ "out1": "Hours back each week",
+ "out1p": "Less copying, chasing and rebuilding the same report.",
+ "out3": "Funder reports in minutes",
+ "out3p": "The numbers you need, ready when someone asks for them.",
+ "out2": "A better service",
+ "out2p": "Decisions based on what's actually happening.",
+ "beliefHead": "What I've seen, three times over",
+ "beliefs": [
+  ["You already have the information","It sits in inboxes, spreadsheets and people's heads."],
+  ["The tools are finally within reach","What once needed a data team, one person can now do."],
+  ["Nobody has time to set it up","Everyone's busy delivering the mission."]
+ ],
+ "whyHead": "Why I'm asking",
+ "stories": [
+  ["AWARE™","Traceability for textiles","As product lead, I turned supply chain data from brands and suppliers into something the whole team and its customers could use - complexity doesn't have to scale with success."],
+  ["Use/space","A civic-tech platform","As technical advisor, I helped the founders see inside their own platform, challenge their dev agency's work and build the budget model behind a funding pitch - there's so much useful information within reach."],
+  ["'For good' companies","Meaningful work","As a product person in sustainability I've worked with so many excellent teams who are great at what they do but don't know what they don't know when it comes to data, technology and AI."]
+ ],
+ "whyAfter": "Each time, my most lasting contribution is getting their data and technology under control so the team could focus on the work that matters.",
+ "convHead": "What a conversation looks like",
+ "steps": [
+  ["Coffee at your place","About 30 to 45 minutes, as soon as suits you. I come to you."],
+  ["You talk me through a normal week","What you're trying to achieve, and where the time goes."],
+  ["You show me the tools you use","Whatever they are. Nothing to prepare, nothing to tidy up first."],
+  ["No pitch","I'm there to listen. What you share stays anonymous in the write-up."]
+ ],
+ "fig": "10",
+ "giveHead": "Organisations, one write-up, free",
+ "giveP": "Once the conversations are done, everyone who took part gets a short report on what I found.",
+ "giveList": ["The problems that came up again and again","What other teams already do well","Simple, practical fixes you can try yourself"],
+ "honestHead": "To be clear about what comes next",
+ "honest1": "This research shapes what I build next, whether that's a product or a service. Studio Rhys also takes on hands-on work, like running an organisation's data and tech for a few months.",
+ "honest2": "If what we discuss sounds useful, we can talk about that separately. If not, you still get the write-up, and that's the end of it.",
+ "footHead": "Up for a coffee?",
+ "footP": "I'm booking conversations now, and there are only ten. Reply to my email or write to me directly, and I'll come to you.",
+ "sign": "Rhys Davies · Studio Rhys, Amsterdam"
+}</script>
+<script id="main">
+{
+const META_TITLE='Mission data research';
+const app=document.getElementById('app');
+let C=JSON.parse(document.getElementById('copy').textContent);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const t=(k,tag,cls)=>{const v=k.split('.').reduce((o,p)=>o==null?'':o[p],C);return '<'+tag+(cls?' class="'+cls+'"':'')+' data-k="'+k+'">'+esc(v==null?'':v)+'</'+tag+'>'};
+const mailHref=()=>'mailto:'+encodeURI(String(C.email).trim())+'?subject=Research%20conversation';
+const ic=(d,s)=>'<svg width="'+(s||16)+'" height="'+(s||16)+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+d+'</svg>';
+const SRC=[
+ '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/>',
+ '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M9 4v16"/>',
+ '<path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 17v-3M12 17v-5M15 17v-2"/>',
+ '<path d="M5 4h14v12l-4 4H5z"/><path d="M15 20v-4h4M8 9h8M8 13h5"/>',
+ '<path d="M4 18V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H8z"/><path d="M8 9h8M8 12h5"/>',
+ '<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/>',
+ '<path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/>',
+ '<path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/>'
+];
+const OUT={time:'<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>',report:'<path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5"/><path d="m9 14 2 2 4-4"/>',service:'<path d="M4 17l5-5 4 4 7-7"/><path d="M15 9h5v5"/>'};
+function wires(dir){
+ const ys=dir==='in'?[8,22,36,50,64,78,92]:[17,50,83];
+ const p=ys.map(y=>dir==='in'?'M0 '+y+' C 40 '+y+', 40 50, 100 50':'M0 50 C 60 50, 40 '+y+', 100 '+y).join(' ');
+ return '<div class="wire" aria-hidden="true"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path d="'+p+'" fill="none" stroke="currentColor" stroke-width="1.5" vector-effect="non-scaling-stroke" opacity=".7"/></svg><span class="down"></span></div>';
+}
+function render(){
+  app.innerHTML=
+  '<section class="band"><div class="wrap">'+
+   '<div class="top">Studio Rhys <a href="https://studio-rhys.com">studio-rhys.com</a></div>'+
+   t('title','h1')+t('lead','p','lead')+
+   '<div class="btnrow"><a class="btn" href="'+esc(mailHref())+'">'+t('cta','span')+'</a>'+t('email','span','addr')+'</div>'+
+   '<div class="flow" role="img" aria-label="Information a team already holds passes through a processing step and comes out as hours saved, funder reports on demand and a better service">'+
+    '<div class="stage"><div class="pile">'+C.chips.map((_,i)=>'<span class="src">'+ic(SRC[i%SRC.length])+t('chips.'+i,'span')+'</span>').join('')+'</div></div>'+
+    wires('in')+
+    '<div class="stage"><div class="machine">'+t('hub','span','name')+
+     '<ol>'+C.process.map((_,i)=>'<li>'+t('process.'+i,'span')+'<i></i></li>').join('')+'</ol></div></div>'+
+    wires('out')+
+    '<div class="stage"><div class="outs">'+
+     [['out1',OUT.time],['out3',OUT.report],['out2',OUT.service]].map(([k,d])=>'<div class="out"><span class="ic">'+ic(d,20)+'</span>'+t(k,'b')+'</div>').join('')+
+    '</div></div>'+
+   '</div></div></section>'+
+  '<section class="band beliefs"><div class="wrap">'+t('beliefHead','h2')+
+   C.beliefs.map((_,i)=>'<div class="brow">'+t('beliefs.'+i+'.0','h3')+t('beliefs.'+i+'.1','p')+'</div>').join('')+'</div></section>'+
+  '<section class="band"><div class="wrap">'+t('whyHead','h2')+
+   '<div class="three">'+C.stories.map((_,i)=>'<div class="card">'+t('stories.'+i+'.0','h3')+t('stories.'+i+'.2','p')+'</div>').join('')+'</div>'+
+   t('whyAfter','p','after')+'</div></section>'+
+  '<section class="band" style="padding-top:0"><div class="wrap split"><div>'+t('convHead','h2')+
+   '<ol class="steps">'+C.steps.map((_,i)=>'<li><div>'+t('steps.'+i+'.0','b')+t('steps.'+i+'.1','span')+'</div></li>').join('')+'</ol></div>'+
+   '<div class="give">'+t('fig','div','fig')+t('giveHead','h3')+t('giveP','p')+'<ul>'+C.giveList.map((_,i)=>t('giveList.'+i,'li')).join('')+'</ul></div>'+
+  '</div></section>'+
+  '<section class="band honest"><div class="wrap">'+t('honestHead','h2')+t('honest1','p')+t('honest2','p')+'</div></section>'+
+  '<section class="band foot"><div class="wrap">'+t('footHead','h2')+t('footP','p')+
+   '<a class="mail" href="'+esc(mailHref())+'">'+t('email','span')+'</a>'+
+   '<small>'+t('sign','span')+' · <a href="https://studio-rhys.com">studio-rhys.com</a></small></div></section>';
+}
+render();
+
+let bar=null,editing=false,saving=false;
+function setEditable(on){
+  document.body.classList.toggle('editing',on);
+  app.querySelectorAll('[data-k]').forEach(el=>{
+    if(on){el.setAttribute('contenteditable','plaintext-only');if(el.contentEditable!=='plaintext-only')el.setAttribute('contenteditable','true');el.spellcheck=true}
+    else el.removeAttribute('contenteditable');
+  });
+}
+function drawBar(msg){
+  bar.innerHTML=editing
+   ?'<span class="msg"></span><button type="button" data-a="cancel">Cancel</button><button type="button" class="primary" data-a="save">Save</button>'
+   :'<span class="msg"></span><button type="button" data-a="edit">Edit page</button>';
+  bar.querySelector('.msg').textContent=msg||'';
+  bar.querySelectorAll('button').forEach(b=>b.disabled=saving);
+}
+function buildDoc(){
+  const reset=(document.head.querySelector('style')||{}).textContent||':root{color-scheme:light}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}';
+  const meta=document.querySelector('meta[name="claude:search"]');
+  const json=JSON.stringify(C,null,1).replace(/</g,'\\u003c');
+  const css=document.getElementById('main-style').textContent;
+  const code=document.getElementById('main').textContent;
+  return '<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>'+reset+'</style></head><body>'+
+   '<title>'+META_TITLE+'</title>\n'+
+   '<meta name="claude:search" content="'+esc(meta?meta.content:'')+'">\n'+
+   '<meta name="claude:viewport-fit-sides" content="cover">\n'+
+   '<link rel="preconnect" href="https://fonts.googleapis.com">\n'+
+   '<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@500&family=Atkinson+Hyperlegible+Next:wght@400;500;600&display=swap" rel="stylesheet">\n'+
+   '<style id="main-style">'+css+'</style>\n<div id="app"></div>\n'+
+   '<script type="application/json" id="copy">'+json+'</scr'+'ipt>\n'+
+   '<script id="main">'+code+'</scr'+'ipt></body></html>';
+}
+async function save(art){
+  const next=JSON.parse(JSON.stringify(C));
+  app.querySelectorAll('[data-k]').forEach(el=>{
+    const v=el.innerText.replace(/\s+\n/g,'\n').trim();
+    const ps=el.dataset.k.split('.');let o=next;ps.slice(0,-1).forEach(p=>o=o[p]);o[ps[ps.length-1]]=v;
+  });
+  const prev=C;C=next;
+  saving=true;drawBar('Saving…');
+  try{await art.publish(buildDoc());}
+  catch(e){
+    C=prev;saving=false;
+    const code=e&&e.code;
+    drawBar(code==='conflict'?'Someone saved at the same time. The page is reloading.':code==='not_granted'||code==='not_writer'?'You can view this page but not save changes.':'Could not save. Try again.');
+  }
+}
+(async()=>{
+  const cl=window.claude;if(!cl||!cl.use)return;
+  const [art,user]=await Promise.all([cl.use('artifact'),cl.use('user')]);
+  if(!art)return;
+  let ok=false;try{ok=user?await user.canEdit():false}catch(e){ok=false}
+  if(!ok)return;
+  bar=document.createElement('div');bar.className='editbar';document.body.appendChild(bar);
+  bar.addEventListener('click',e=>{
+    const a=e.target.closest('button')?.dataset.a;if(!a||saving)return;
+    if(a==='edit'){editing=true;setEditable(true);drawBar('Click any text to change it.');app.querySelector('[data-k]')?.focus()}
+    if(a==='cancel'){editing=false;render();drawBar()}
+    if(a==='save')save(art);
+  });
+  app.addEventListener('keydown',e=>{if(editing&&e.key==='Enter'&&!e.shiftKey){e.preventDefault()}});
+  drawBar();
+})();
+}
+</script>
+</body>
+</html>
