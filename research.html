@@ -24,6 +24,19 @@
 <link rel="preload" href="/fonts/atkinson-hyperlegible-next-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 </head>
 <body>
+<header class="navbar" id="navbar">
+  <div class="inner">
+    <a class="wordmark" href="/">Studio Rhys</a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links" onclick="var n=document.getElementById('navbar');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o);this.textContent=o?'Close':'Menu';">Menu</button>
+    <nav class="nav-links" id="nav-links">
+      <a href="/about">About</a>
+      <a href="/services">Services</a>
+      <a href="/#case-studies">Case studies</a>
+      <a href="https://rhysthedavies.com" target="_blank" rel="noopener">Blog</a>
+      <a class="nav-cta" href="mailto:rhys@studio-rhys.com?subject=Coffee%20with%20Studio%20Rhys">Get in touch</a>
+    </nav>
+  </div>
+</header>
 <style id="main-style">
 @font-face{font-family:"Atkinson Hyperlegible Next";src:url(/fonts/atkinson-hyperlegible-next-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Atkinson Hyperlegible Next";src:url(/fonts/atkinson-hyperlegible-next-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
@@ -122,8 +135,35 @@ body.editing .foot [data-k],body.editing .beliefs [data-k],body.editing .machine
 body.editing a{pointer-events:none}
 body.editing a [data-k],body.editing a[data-k]{pointer-events:auto}
 @media(max-width:900px){.flow{grid-template-columns:minmax(0,1fr);padding:20px}.wire{height:44px}.wire svg{display:none}.wire .down{display:block;position:absolute;left:50%;top:6px;bottom:6px;width:2px;background:currentColor;transform:translateX(-1px)}.wire .down::after{content:"";position:absolute;left:-5px;bottom:-2px;border:6px solid transparent;border-top:8px solid currentColor;border-bottom:0}.three{grid-template-columns:minmax(0,1fr)}.split{grid-template-columns:minmax(0,1fr);gap:32px}.brow{grid-template-columns:minmax(0,1fr);gap:8px}}
+
+
+/* Site header and footer, copied from css/style.css so this page matches the rest of studio-rhys.com */
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+.inner{max-width:1168px;margin:0 auto;padding:0 24px}
+.navbar{position:sticky;top:0;z-index:10;background:#fdfcfa;border-bottom:1px solid #e9e5db}
+.navbar .inner{display:flex;align-items:center;justify-content:space-between;height:64px}
+.wordmark{font-weight:600;font-size:16px;letter-spacing:-.01em;color:#24211c;text-decoration:none}
+.nav-links{display:flex;align-items:center;gap:32px}
+.nav-links a{font-size:14.5px;color:#5f594f;text-decoration:none}
+.nav-links a:hover{color:#24211c}
+.nav-links a.nav-cta{color:#fdfcfa;background:#b54a2a;padding:9px 16px;border-radius:6px;font-weight:500}
+.nav-links a.nav-cta:hover{background:#24211c;color:#fdfcfa}
+.menu-toggle{display:none}
+@media(max-width:720px){.menu-toggle{display:block;font:inherit;font-size:14.5px;font-weight:500;color:#24211c;background:none;border:1px solid #e9e5db;border-radius:6px;padding:7px 14px;cursor:pointer}.nav-links{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:#fdfcfa;border-bottom:1px solid #e9e5db;padding:8px 24px 24px}.navbar.open .nav-links{display:flex}.nav-links a{padding:12px 0;border-top:1px solid #e9e5db;font-size:16px}.nav-links a:first-child{border-top:none}.nav-links a.nav-cta{margin-top:16px;text-align:center;padding:13px 16px;border-top:none}}
+footer{background:#173f35;margin-top:-1px;position:relative}
+footer .inner{padding-top:24px;padding-bottom:48px;font-size:13.5px;line-height:1.6;color:rgba(253,252,250,.65)}
+footer a{color:inherit;text-decoration:none;border-bottom:1px solid currentColor;white-space:nowrap}
+footer a:hover{color:#e8896b}
+/* the site header replaces the page's own top line */
+.top{display:none}
+.foot small{display:none}
+h1{margin-top:0}
 </style>
 <div id="app"></div>
+<footer>
+  <div class="inner">Studio Rhys - Rhys Davies, Amsterdam. <a href="mailto:rhys@studio-rhys.com">rhys@studio-rhys.com</a> · <a href="tel:+31619420567">+31 6 1942 0567</a> · KVK 97713430 · btw NL005283688B54 · <a href="/privacy">Privacy</a> · <a href="/ai">AI policy</a></div>
+</footer>
+
 <script type="application/json" id="copy">{
  "title": "How do mission-driven teams use what they already know?",
  "lead": "I'm talking to mission driven organisations in Amsterdam about the information behind their work. I want to understand where it helps, where you get stuck, and what could give you time back. Everyone who takes part gets the findings for free.",
